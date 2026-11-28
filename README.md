@@ -16,6 +16,8 @@ For agents with built-in skill discovery, copy the entire selected skill directo
 
 ## Skills
 
+See [When to use each skill](WHEN-TO-USE.md) for use cases and examples.
+
 - [Remotion](skills/remotion-video/SKILL.md) · [remotion-dev/skills](https://github.com/remotion-dev/skills)
 - [Motion Canvas](skills/motion-canvas/SKILL.md) · [motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas)
 - [Motion for React and JavaScript](skills/motion-ui/SKILL.md) · [motiondivision/motion](https://github.com/motiondivision/motion)
